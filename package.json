@@ -1,0 +1,19 @@
+{
+  "name": "sigmo-http-servers",
+  "version": "1.0.0",
+  "description": "Starter project for the Sigmo HTTP Servers in TypeScript course",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc --watch & node --watch dist/server.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
